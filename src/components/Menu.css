@@ -1,0 +1,153 @@
+.menu {
+  padding: var(--section-y) var(--edge);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.menu-head {
+  max-width: 640px;
+  margin-bottom: clamp(40px, 6vw, 72px);
+}
+.menu-head .eyebrow { margin-bottom: 20px; }
+
+/* ---- Menu list ---- */
+.menu-list {
+  list-style: none;
+  border-top: 1px solid var(--color-surface-variant);
+}
+
+.menu-row {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding: 28px 12px;
+  border-bottom: 1px solid var(--color-surface-variant);
+  transition: padding 0.4s var(--ease-out), background 0.4s var(--ease-out);
+  cursor: default;
+}
+
+.menu-row:hover {
+  padding-left: 24px;
+  padding-right: 24px;
+  background: linear-gradient(90deg, rgba(255, 92, 0, 0.05), transparent);
+}
+
+.menu-row-main { flex-shrink: 0; }
+
+.menu-row h3 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--color-primary);
+  transition: color 0.3s ease;
+}
+
+.menu-row:hover h3 { color: var(--color-tomato-red); }
+
+.menu-flag {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-crust-gold);
+  border: 1px solid var(--color-crust-gold);
+  padding: 4px 9px;
+  border-radius: 100px;
+}
+
+.menu-row p {
+  font-size: 0.9rem;
+  color: var(--color-on-surface-variant);
+  font-weight: 300;
+  margin-top: 6px;
+  letter-spacing: 0.01em;
+}
+
+.menu-dots {
+  flex: 1;
+  align-self: center;
+  height: 1px;
+  background-image: linear-gradient(
+    to right,
+    var(--color-surface-variant) 40%,
+    transparent 0
+  );
+  background-size: 8px 1px;
+  background-repeat: repeat-x;
+}
+
+.menu-price {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+@media (max-width: 640px) {
+  .menu-row { flex-wrap: wrap; }
+  .menu-dots { display: none; }
+  .menu-price { margin-left: auto; }
+}
+
+/* ---- Reservation CTA ---- */
+.reserve {
+  position: relative;
+  margin-top: clamp(64px, 9vw, 120px);
+  border-radius: 28px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.reserve-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(80% 120% at 85% 10%, rgba(255, 92, 0, 0.4), transparent 55%),
+    var(--color-ink);
+}
+
+.reserve-content {
+  padding: clamp(48px, 8vw, 96px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #f4ede6;
+}
+
+.reserve-content .eyebrow { margin-bottom: 20px; }
+
+.reserve-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.4rem, 6vw, 4.25rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.reserve-title em { font-style: italic; font-weight: 400; color: var(--color-crust-gold); }
+
+.reserve-content p {
+  margin: 24px 0 36px;
+  font-size: 0.98rem;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  color: rgba(244, 237, 230, 0.7);
+}
+
+.btn-cream {
+  padding: 16px 36px;
+  border-radius: 100px;
+  background: #f4ede6;
+  color: var(--color-ink);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.3);
+}
+.btn-cream:hover { background: #fff; }

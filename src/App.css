@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --color-primary: #141210;
+  --color-background: #fdf8f8;
+  --color-cream: #f4ede6;
+  --color-on-surface-variant: #5b5754;
+  --color-on-surface: #1c1b1b;
+  --color-basil-green: #2b5931;
+  --color-ember-glow: #ff5c00;
+  --color-tomato-red: #d12d21;
+  --color-crust-gold: #e3a345;
+  --color-surface: #ffffff;
+  --color-surface-dim: #efe9e4;
+  --color-surface-variant: #e7e0d9;
+  --color-ink: #15110f;
+
+  --font-display: 'EB Garamond', serif;
+  --font-body: 'Hanken Grotesk', sans-serif;
+
+  --edge: clamp(24px, 6vw, 96px);
+  --section-y: clamp(96px, 14vh, 180px);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-tomato-red);
+  color: #fff;
+}
+
+.app {
+  width: 100%;
+  position: relative;
+}
+
+/* Shared eyebrow / label */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-tomato-red);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: var(--color-tomato-red);
+}
+
+/* Shared section heading */
+.section-heading {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.4rem, 6vw, 4.25rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--color-primary);
+}
+
+.section-heading em {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.muted {
+  color: var(--color-on-surface-variant);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

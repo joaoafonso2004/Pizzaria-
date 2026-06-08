@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f7f3f2",
+                    "tomato-red": "#D12D21",
+                    "basil-green": "#2B5931",
+                    "surface-dim": "#ddd9d8",
+                    "tertiary-fixed-dim": "#cac6c3",
+                    "error": "#ba1a1a",
+                    "outline": "#747878",
+                    "on-tertiary-container": "#868381",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#1c1b1a",
+                    "on-secondary-fixed-variant": "#454746",
+                    "on-surface-variant": "#444748",
+                    "on-primary-fixed-variant": "#474646",
+                    "inverse-surface": "#313030",
+                    "surface-container": "#f1edec",
+                    "on-background": "#1c1b1b",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#1c1b1b",
+                    "secondary-container": "#e2e3e1",
+                    "ember-glow": "#FF5C00",
+                    "surface-tint": "#5f5e5e",
+                    "background": "#fdf8f8",
+                    "on-tertiary-fixed-variant": "#484645",
+                    "surface-variant": "#e5e2e1",
+                    "surface": "#fdf8f8",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-secondary-container": "#636563",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "outline-variant": "#c4c7c7",
+                    "on-secondary-fixed": "#1a1c1b",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-on-surface": "#f4f0ef",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#1c1b1b",
+                    "primary": "#000000",
+                    "surface-container-high": "#ebe7e6",
+                    "secondary-fixed": "#e2e3e1",
+                    "tertiary-container": "#1c1b1a",
+                    "surface-bright": "#fdf8f8",
+                    "secondary-fixed-dim": "#c6c7c5",
+                    "crust-gold": "#E3A345",
+                    "secondary": "#5d5f5d",
+                    "inverse-primary": "#c8c6c5",
+                    "tertiary": "#000000",
+                    "tertiary-fixed": "#e6e1df",
+                    "on-primary-container": "#858383",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "gutter": "32px",
+                    "section-gap": "20vh",
+                    "margin-edge": "64px",
+                    "margin-edge-mobile": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Hanken Grotesk"],
+                    "headline-md": ["EB Garamond"],
+                    "button-text": ["Hanken Grotesk"],
+                    "headline-md-mobile": ["EB Garamond"],
+                    "display-lg": ["EB Garamond"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "body-md": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-md": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "button-text": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-md-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "display-lg": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fdf8f8;
+            overflow-x: hidden;
+        }
+        .glassmorphism-overlay {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .ingredient-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+        .ingredient-float-delayed {
+            animation: float 8s ease-in-out infinite;
+            animation-delay: 1s;
+        }
+        .ingredient-float-slow {
+            animation: float 12s ease-in-out infinite;
+            animation-delay: -2s;
+        }
+        .narrative-text {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1.2s ease-out, transform 1.2s ease-out;
+        }
+        .narrative-text.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-edge py-8 bg-transparent text-primary dark:text-primary-fixed glassmorphism-overlay">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-primary-fixed">Neapolitan Space</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed border-b border-primary dark:border-primary-fixed pb-1" href="#">Process</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Menu</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Reservations</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-DEFAULT font-button-text text-button-text hover:opacity-70 transition-opacity duration-300">Order Now</button>
+</nav>
+<!-- Main Content: The Deconstruction Section -->
+<main class="relative w-full min-h-[2048px]">
+<!-- Section 2: Deconstruction Canvas -->
+<section class="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden" id="deconstruction">
+<!-- 3D Scene Simulation -->
+<div class="relative w-full h-full max-w-screen-xl mx-auto flex items-center justify-center">
+<!-- Central Base (Dough) -->
+<div class="absolute z-10 w-[614px] h-[614px] md:w-[716px] md:h-[716px] opacity-90">
+<img alt="72-Hour Fermented Dough" class="w-full h-full object-contain filter drop-shadow-2xl" data-alt="A hyper-realistic studio shot of a raw, perfectly hydrated Neapolitan pizza dough disc resting on a minimalist white surface. The lighting is high-key and soft, highlighting the smooth, elastic texture and small air bubbles of a 72-hour fermentation process. The background is a clean, off-white gallery aesthetic, maintaining a premium and artisanal feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkXY7GcGf4D99Lf_8yucEVUq1rGMW4JNWYcO-0AohQSkMcuBAj_a6V9ZGbDKmMUTkK-ND9Mvvv-9lW8S2coVzvST28aoS16cx8rk0FYMBPJ9K539ClMw8bisSrLdYc91qI5aN0e5FNN492Xul6KITZalLeSbHCrbYk7mOtT64koGTiKCLauf7jgM0pGwVyuLOj03equ6-R2zvlzJCyIMvUciWfMzx4WQpXgTtzbw6IjHsKNFK8qFBFoh9O0gyaTxzuPPYWtQBj--wL"/>
+</div>
+<!-- Floating Ingredients -->
+<!-- Tomato Cluster -->
+<div class="absolute z-20 top-[15%] left-[20%] w-32 h-32 ingredient-float">
+<img alt="San Marzano Tomato" class="w-full h-full object-contain filter drop-shadow-xl" data-alt="A macro studio photograph of a vibrant, deep red San Marzano tomato with glistening water droplets, floating in a zero-gravity environment. The lighting is crisp and cinematic, emphasizing the rich color and organic texture against a pristine minimalist off-white background. Part of a sophisticated culinary art installation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTvfqYy_eHL8eKD1HFvXILrJJRo9-IyL5IythqbAdho94NU9DACMhKLrMxLovWYvpcadnsyiuxXZUNyfQTorB4H4mGCNGoLXhp9V3zF0XVF-KHerv16OctuG61NuqYBKduLb0ayfUEztASZabfRTiwbKZ0WBjf-3nxbc5KsU8wv0fRtyH5asEgv5WtscYkmcUPI2HvEb6mt4EoXDBgmNlWQmG97yktQ0aj_vdWVCghsw-8KpYlqiugtcynrAfw4ggZpGOk84dNeutd"/>
+</div>
+<!-- Mozzarella Sphere -->
+<div class="absolute z-20 bottom-[20%] right-[25%] w-40 h-40 ingredient-float-delayed">
+<img alt="Fresh Mozzarella" class="w-full h-full object-contain filter drop-shadow-xl" data-alt="A sphere of fresh, hand-pulled buffalo mozzarella with a soft, milky sheen, suspended in mid-air as if in slow motion. The visual style is ultra-clean and high-end, focusing on the creamy texture and artisanal quality. Set against a bright, airy studio background with soft shadows that ground the object in a virtual space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuE8Vg5FuuSuT1e3SacrrVnxtf0TmEwlaiewiukwdS1jb5oYqzRGRps5Mxeb76cKjW9pTLf7SpyGqvRkQmRdgHgdCdCOcEXPiCYaZjedA0bpHWCkmL64Mbg4KZ6MqFC_tGIQiYMWM2eJMji3NtvYl9zks3keQnYXhI2LmpvXiifiP7-0FpDKjAiF-pD8pJENtypsm2_LKLuyIm1kNuGvUcqTxBsNVfkE1UkLgMBLhmyBQ_z5RTV0SDS4D7E5g_WMi_--t8c510BjKy"/>
+</div>
+<!-- Basil Leaf -->
+<div class="absolute z-20 top-[30%] right-[15%] w-24 h-24 ingredient-float-slow">
+<img alt="Basil Leaf" class="w-full h-full object-contain filter drop-shadow-lg" data-alt="A single, bright green basil leaf captured in exquisite detail, showing every vein and organic curve. The leaf is floating gracefully in a minimalist white void, lit by soft gallery-style lights that create a sense of freshness and exclusivity. The aesthetic is modern, clean, and highlights the ingredient as a work of art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEX6mFRsmLWCiFJTRXg9MWmHoBvu9BtRjwrrXbmaF1qNEEYJa0vZsXlKN3ytCW16FtsZ2vM3XCWFSm1zTc8mKe_e6u8YC1EfaVKuCA3z5QVxh6ys6ghsVzddxoKLBqobEggZYviH9EEmd3sKLlURC19YH9reLix4rV0WM7LcKdTPCQ-tDWoFOyeEmvpWNfb-1yzgDud0tqdOa8fCr1c8nSbZonahcvrbPdmjuZQuCcTHf5FHO6loGgF1f7P7W2jVg6nZrMmtU9Yo59"/>
+</div>
+<!-- Additional Tomato -->
+<div class="absolute z-20 bottom-[10%] left-[30%] w-20 h-20 ingredient-float">
+<img alt="Cherry Tomato" class="w-full h-full object-contain filter drop-shadow-lg" data-alt="A small cherry tomato, deep crimson and perfectly ripe, suspended in a minimalist studio setting. The lighting is bright and high-contrast, emphasizing the glossy skin and sculptural form of the fruit. Part of a larger deconstructed pizza composition in a premium artisanal style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF-_WU3gfKrGe5KqiavVO59hReayNbgu5a2BX3mNIzy6FIfCgmNfBRVuFtzOQjkoqn1LSpXw3RC3aqLS7zxyRB3LDT4ZLwgPhqbgl9eSSg7x6hMVKEKUxsCiTRN14Br8Ee47hkZU6Zp48p4oi5_HtRfBvtNg5domLcecYi4Eku1kDXV_1B8O4A5oOgH-Vy8_mlRRqXx4JQQgf8EGgreYpRC4N-v8ClefnnXT4bYsCJXvfTfwQZlC95wRqC-uFGufWAwGDnzqPlMbfh"/>
+</div>
+<!-- Floating Flour Dust / Particles -->
+<div class="absolute inset-0 z-0 pointer-events-none">
+<div class="absolute top-1/4 left-1/3 w-2 h-2 bg-outline-variant rounded-full opacity-20 blur-sm"></div>
+<div class="absolute top-1/2 right-1/4 w-3 h-3 bg-outline-variant rounded-full opacity-30 blur-md"></div>
+<div class="absolute bottom-1/4 left-1/2 w-1 h-1 bg-outline-variant rounded-full opacity-25 blur-none"></div>
+</div>
+</div>
+<!-- Narrative UI Layers -->
+<div class="absolute inset-0 px-margin-edge flex flex-col justify-between py-32 pointer-events-none">
+<div class="max-w-md narrative-text" id="text-1">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">San Marzano Tomatoes.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Grown in the volcanic soil of Vesuvius, hand-picked for a sweetness that defies explanation.</p>
+</div>
+<div class="self-end max-w-md text-right narrative-text" id="text-2">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Hand-pulled Mozzarella.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Fior di latte crafted at dawn, delivered within hours to maintain its delicate, milky soul.</p>
+</div>
+<div class="max-w-md narrative-text" id="text-3">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">72-Hour Fermented Dough.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">A slow ritual of patience, resulting in a crust that is impossibly light, airy, and charred by fire.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-margin-edge py-gutter flex flex-col md:flex-row justify-between items-center gap-unit bg-surface dark:bg-background border-t border-outline-variant dark:border-on-surface-variant z-50 relative">
+<div class="font-headline-md text-headline-md text-primary">Neapolitan Space</div>
+<div class="font-body-md text-body-md text-on-surface-variant">© 2024 Neapolitan Space. Crafted for the artisanal palate.</div>
+<div class="flex gap-gutter">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tomato-red transition-colors" href="#">Instagram</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tomato-red transition-colors" href="#">Privacy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tomato-red transition-colors" href="#">Press</a>
+</div>
+</footer>
+<script>
+        // Scroll interaction for narrative text
+        window.addEventListener('scroll', () => {
+            const scrollPercent = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
+            
+            const text1 = document.getElementById('text-1');
+            const text2 = document.getElementById('text-2');
+            const text3 = document.getElementById('text-3');
+
+            // Thresholds for text appearance based on scroll
+            if (scrollPercent > 0.05) text1.classList.add('visible');
+            else text1.classList.remove('visible');
+
+            if (scrollPercent > 0.25) text2.classList.add('visible');
+            else text2.classList.remove('visible');
+
+            if (scrollPercent > 0.45) text3.classList.add('visible');
+            else text3.classList.remove('visible');
+            
+            // Background blur effect as we approach the end of the section
+            const deconstruction = document.getElementById('deconstruction');
+            if (scrollPercent > 0.6) {
+                deconstruction.style.filter = `blur(${(scrollPercent - 0.6) * 40}px)`;
+            } else {
+                deconstruction.style.filter = 'blur(0px)';
+            }
+        });
+
+        // Magnetic button effect simulation
+        const button = document.querySelector('button');
+        button.addEventListener('mousemove', (e) => {
+            const rect = button.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            button.style.transform = `translate(${x * 0.2}px, ${y * 0.2}px)`;
+        });
+        button.addEventListener('mouseleave', () => {
+            button.style.transform = `translate(0, 0)`;
+        });
+    </script>
+</body></html>

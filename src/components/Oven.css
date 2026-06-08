@@ -1,0 +1,143 @@
+.oven {
+  position: relative;
+  background: var(--color-ink);
+  color: #f4ede6;
+  padding: clamp(110px, 16vh, 200px) var(--edge);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Ember glow */
+.oven-ember {
+  position: absolute;
+  top: -10%;
+  right: -10%;
+  width: 70vw;
+  height: 70vw;
+  max-width: 900px;
+  max-height: 900px;
+  background: radial-gradient(
+    circle,
+    rgba(255, 92, 0, 0.55) 0%,
+    rgba(209, 45, 33, 0.25) 32%,
+    transparent 62%
+  );
+  filter: blur(40px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Subtle charcoal texture */
+.oven-grain {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.5;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.05) 1px,
+    transparent 1px
+  );
+  background-size: 4px 4px;
+  pointer-events: none;
+}
+
+.oven-inner {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(48px, 7vw, 110px);
+  align-items: center;
+}
+
+@media (max-width: 920px) {
+  .oven-inner { grid-template-columns: 1fr; gap: 56px; }
+}
+
+/* ---- Big stat ---- */
+.eyebrow-light { color: var(--color-crust-gold); }
+.eyebrow-light::before { background: var(--color-crust-gold); }
+
+.oven-temp {
+  display: flex;
+  align-items: flex-start;
+  margin: 24px 0 4px;
+  line-height: 0.86;
+}
+
+.oven-temp-num {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(7rem, 22vw, 15rem);
+  letter-spacing: -0.04em;
+  background: linear-gradient(180deg, #fff 10%, #ff5c00 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.oven-deg {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  font-weight: 400;
+  color: var(--color-crust-gold);
+  margin-top: 0.4em;
+}
+
+.oven-stat-label {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #f4ede6;
+  margin-bottom: 22px;
+}
+
+.oven-stat-desc {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  font-weight: 300;
+  color: rgba(244, 237, 230, 0.65);
+  max-width: 440px;
+}
+
+/* ---- Steps ---- */
+.oven-steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.oven-step {
+  display: flex;
+  gap: 28px;
+  padding: 32px 0;
+  border-top: 1px solid rgba(244, 237, 230, 0.14);
+}
+.oven-step:last-child { border-bottom: 1px solid rgba(244, 237, 230, 0.14); }
+
+.oven-step-no {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--color-ember-glow);
+  padding-top: 6px;
+  min-width: 36px;
+}
+
+.oven-step-body h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.oven-step-body p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  font-weight: 300;
+  color: rgba(244, 237, 230, 0.62);
+  max-width: 420px;
+}

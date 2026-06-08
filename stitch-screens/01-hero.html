@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Neapolitan Space | Elevated Artisanal Pizza</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#e6e1df",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#484645",
+                    "tertiary-fixed-dim": "#cac6c3",
+                    "surface-dim": "#ddd9d8",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-surface-variant": "#444748",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#858383",
+                    "surface-bright": "#fdf8f8",
+                    "on-primary-fixed": "#1c1b1b",
+                    "error-container": "#ffdad6",
+                    "secondary": "#5d5f5d",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#e2e3e1",
+                    "primary": "#000000",
+                    "background": "#fdf8f8",
+                    "surface-tint": "#5f5e5e",
+                    "inverse-surface": "#313030",
+                    "on-secondary-fixed": "#1a1c1b",
+                    "on-primary-fixed-variant": "#474646",
+                    "basil-green": "#2B5931",
+                    "ember-glow": "#FF5C00",
+                    "on-tertiary-container": "#868381",
+                    "surface-container-low": "#f7f3f2",
+                    "secondary-container": "#e2e3e1",
+                    "surface-variant": "#e5e2e1",
+                    "on-surface": "#1c1b1b",
+                    "surface-container": "#f1edec",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-secondary-container": "#636563",
+                    "tertiary": "#000000",
+                    "surface-container-high": "#ebe7e6",
+                    "on-background": "#1c1b1b",
+                    "crust-gold": "#E3A345",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#1c1b1b",
+                    "primary-fixed": "#e5e2e1",
+                    "on-secondary-fixed-variant": "#454746",
+                    "tomato-red": "#D12D21",
+                    "inverse-primary": "#c8c6c5",
+                    "surface": "#fdf8f8",
+                    "secondary-fixed-dim": "#c6c7c5",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#1c1b1a",
+                    "tertiary-container": "#1c1b1a",
+                    "outline-variant": "#c4c7c7",
+                    "outline": "#747878",
+                    "inverse-on-surface": "#f4f0ef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-edge-mobile": "24px",
+                    "gutter": "32px",
+                    "section-gap": "20vh",
+                    "margin-edge": "64px"
+            },
+            "fontFamily": {
+                    "headline-md": ["EB Garamond", "serif"],
+                    "button-text": ["Hanken Grotesk", "sans-serif"],
+                    "headline-md-mobile": ["EB Garamond", "serif"],
+                    "body-md": ["Hanken Grotesk", "sans-serif"],
+                    "label-caps": ["Hanken Grotesk", "sans-serif"],
+                    "display-lg": ["EB Garamond", "serif"],
+                    "display-lg-mobile": ["EB Garamond", "serif"],
+                    "body-lg": ["Hanken Grotesk", "sans-serif"]
+            },
+            "fontSize": {
+                    "headline-md": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "button-text": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-md-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fdf8f8;
+            overflow-x: hidden;
+        }
+
+        .glassmorphism-overlay {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .magnetic-pull {
+            transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .scroll-indicator-line {
+            width: 1px;
+            height: 60px;
+            background: linear-gradient(to bottom, #000000 50%, transparent 50%);
+            background-size: 100% 200%;
+            animation: scrollLine 2s infinite ease-in-out;
+        }
+
+        @keyframes scrollLine {
+            0% { background-position: 0% 100%; }
+            100% { background-position: 0% 0%; }
+        }
+
+        .hero-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+        }
+
+        .fade-in-stagger {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s forwards cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-tomato-red selection:text-white">
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-edge py-8 bg-transparent">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-primary-fixed">
+            Neapolitan Space
+        </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors hover:opacity-70" href="#">Process</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors hover:opacity-70" href="#">Menu</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors hover:opacity-70" href="#">Reservations</a>
+</div>
+<button class="magnetic-pull px-gutter py-unit bg-primary text-white font-button-text text-button-text uppercase transition-transform hover:scale-105 active:scale-95">
+            Order Now
+        </button>
+</nav>
+<!-- Main Narrative Canvas -->
+<main class="relative w-full h-screen flex flex-col items-center justify-center overflow-hidden px-margin-edge-mobile md:px-margin-edge">
+<!-- 3D Pizza Scene Container -->
+<div class="absolute inset-0 z-0 flex items-center justify-center pointer-events-none">
+<div class="relative w-full max-w-[800px] aspect-square hero-float">
+<!-- Hyper-realistic 3D Pizza Placeholder -->
+<img alt="A hyper-realistic 3D model of a single, perfect Margherita pizza" class="w-full h-full object-contain filter drop-shadow-2xl" data-alt="A hyper-realistic, high-angle studio photograph of a single perfect Margherita pizza with a charred leopard-spotted crust, vibrant tomato sauce, and melting fresh buffalo mozzarella. The pizza is suspended in a vast, minimalist off-white void with high-key gallery lighting that creates soft, elegant shadows. The aesthetic is extremely clean and artisanal, highlighting the textures of the basil leaves and the golden crust against a pristine background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCudwMMb6mZ28A5irH5p5JUK0czAGt-iuUWWqoWWxE0TI28AA7ooEXRoH9w4DYcPRdP3tAVVtNlAMMm201Rlpujw8LE2IWUDV4d9q2p4rNFJWe0K8sGyzWon2dz3k0r7yvGJy5j2TJ6Xlw-nrtokOniLHzh2wz_8phwo3QEPRNwuLFISwgXR3CKdS_x3KX45U5azEAefpid5IauqiDY5SKmcxvTmEKXlEGt_cuzmZ_UUT6BnB1bRJT9e109PNVmzMJFWuxn0Zsk9VaT"/>
+</div>
+</div>
+<!-- Hero Content Overlay -->
+<div class="relative z-10 flex flex-col items-center text-center">
+<h1 class="fade-in-stagger font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary max-w-4xl tracking-tight leading-[0.9]">
+                Elevated<br/>
+<span class="italic font-normal">Neapolitan</span>
+</h1>
+<p class="fade-in-stagger font-body-lg text-body-lg text-on-surface-variant mt-gutter opacity-80 max-w-lg" style="animation-delay: 0.2s;">
+                Where ancestral technique meets the precision of a modern gallery. Every ingredient is an intentional brushstroke.
+            </p>
+</div>
+<!-- Scroll Indicator (Shared Logic) -->
+<div class="absolute bottom-12 flex flex-col items-center gap-unit">
+<span class="font-label-caps text-label-caps tracking-widest text-on-surface-variant uppercase">Scroll to explore</span>
+<div class="scroll-indicator-line mt-2"></div>
+</div>
+</main>
+<!-- Vanilla JS for Micro-interactions -->
+<script>
+        // Magnetic Button Effect
+        const buttons = document.querySelectorAll('.magnetic-pull');
+        buttons.forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                btn.style.transform = `translate(${x * 0.3}px, ${y * 0.3}px)`;
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = `translate(0, 0)`;
+            });
+        });
+
+        // Simple Scroll Parallax for the Pizza
+        window.addEventListener('scroll', () => {
+            const pizza = document.querySelector('.hero-float');
+            const scrolled = window.pageYOffset;
+            const rate = scrolled * 0.15;
+            
+            if (pizza) {
+                pizza.style.transform = `translateY(${rate}px) rotate(${rate * 0.05}deg)`;
+            }
+        });
+    </script>
+</body></html>

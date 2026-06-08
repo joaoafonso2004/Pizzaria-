@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#fdf8f8",
+                    "outline": "#747878",
+                    "on-tertiary-fixed": "#1c1b1a",
+                    "ember-glow": "#FF5C00",
+                    "tertiary-fixed": "#e6e1df",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "surface-container": "#f1edec",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-tint": "#5f5e5e",
+                    "tertiary-container": "#1c1b1a",
+                    "primary": "#000000",
+                    "on-surface": "#1c1b1b",
+                    "on-tertiary-container": "#868381",
+                    "surface-dim": "#ddd9d8",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-primary": "#c8c6c5",
+                    "on-surface-variant": "#444748",
+                    "on-primary-fixed-variant": "#474646",
+                    "inverse-surface": "#313030",
+                    "tomato-red": "#D12D21",
+                    "surface-container-high": "#ebe7e6",
+                    "primary-container": "#1c1b1b",
+                    "surface": "#fdf8f8",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#fdf8f8",
+                    "on-tertiary-fixed-variant": "#484645",
+                    "surface-container-low": "#f7f3f2",
+                    "on-secondary": "#ffffff",
+                    "crust-gold": "#E3A345",
+                    "surface-variant": "#e5e2e1",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#5d5f5d",
+                    "basil-green": "#2B5931",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#c4c7c7",
+                    "secondary-container": "#e2e3e1",
+                    "on-secondary-container": "#636563",
+                    "on-secondary-fixed": "#1a1c1b",
+                    "inverse-on-surface": "#f4f0ef",
+                    "tertiary-fixed-dim": "#cac6c3",
+                    "on-background": "#1c1b1b",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#000000",
+                    "secondary-fixed": "#e2e3e1",
+                    "on-primary-container": "#858383",
+                    "secondary-fixed-dim": "#c6c7c5",
+                    "on-secondary-fixed-variant": "#454746"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "gutter": "32px",
+                    "section-gap": "20vh",
+                    "margin-edge": "64px",
+                    "margin-edge-mobile": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-md": ["EB Garamond"],
+                    "display-lg": ["EB Garamond"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "button-text": ["Hanken Grotesk"],
+                    "headline-md-mobile": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "display-lg": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "button-text": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-md-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glassmorphism-overlay {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .magnetic-pull {
+            transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .stagger-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+            opacity: 0;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .scroll-line-container {
+            height: 100px;
+            width: 1px;
+            background: rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .scroll-line-fill {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0%;
+            background: #000;
+            transition: height 0.1s linear;
+        }
+        .bokeh-bg {
+            filter: blur(8px);
+            transition: filter 0.8s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-background text-primary font-body-md overflow-x-hidden selection:bg-tomato-red selection:text-white">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 md:px-margin-edge py-8 bg-transparent">
+<div class="font-headline-md text-headline-md tracking-tighter text-primary">Neapolitan Space</div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Process</a>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1" href="#">Menu</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Reservations</a>
+</nav>
+<button class="magnetic-pull px-gutter py-unit bg-primary text-on-primary font-button-text text-button-text rounded-DEFAULT uppercase tracking-widest hover:opacity-70 transition-opacity">
+            Order Now
+        </button>
+</header>
+<main class="relative min-h-screen pt-32 pb-section-gap flex flex-col items-center">
+<!-- 3D Pizza Background (Simulated via high-end photography with DOF) -->
+<div class="fixed inset-0 -z-10 w-full h-full">
+<img alt="Artisanal Neapolitan Pizza" class="w-full h-full object-cover bokeh-bg opacity-40" data-alt="A hyper-realistic close-up studio photograph of a classic Neapolitan pizza with charred crust, vibrant red tomato sauce, and fresh white mozzarella pearls. The image uses a shallow depth of field, causing the background to blur into a soft bokeh of warm kitchen lights and shadows. The aesthetic is clean and premium, dominated by off-white tones and rich textures, reflecting a minimalist gallery style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtlB8y7NmH-tjWnraNCIQBPXApAIXhmxLS8hSdv0roS8Mxl2G5nXm61JlQYWyWTYq0ePwit2lUIwlX4vqGBgiaVyRKuapy0MoSiOoAEosjE0faE54NagCG-f-jFPbifjkulODVljRmrhV6m0bkIkqW8iPJDHbn6ooRjBFLRlAL0Tj01do8h9ru_hKhdIfM6su9IinESp4-R7bgSUWO30R7VdC2YK8MVl-A2Yn3mj4RuGuoXbKnnDdafdmh9gUgmN-eRlLRAdj38I7v"/>
+</div>
+<!-- Section Narrative -->
+<div class="max-w-4xl w-full px-margin-edge-mobile md:px-0 text-center mb-12">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-gutter stagger-fade-in" style="animation-delay: 0.1s;">
+                The Daily Curation
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto stagger-fade-in" style="animation-delay: 0.3s;">
+                A focused selection of masterpieces, prepared with 48-hour fermented dough and ingredients sourced from the slopes of Vesuvius.
+            </p>
+</div>
+<!-- Menu Card -->
+<div class="w-full max-w-2xl px-margin-edge-mobile md:px-0 stagger-fade-in" style="animation-delay: 0.5s;">
+<div class="glassmorphism-overlay border border-primary/10 rounded-xl p-8 md:p-12 shadow-sm">
+<ul class="space-y-gutter">
+<li class="flex justify-between items-end border-b border-outline-variant/30 pb-4 group">
+<div class="flex flex-col">
+<span class="font-headline-md text-2xl mb-1 group-hover:text-tomato-red transition-colors">Margherita Extra</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">San Marzano D.O.P, Mozzarella di Bufala, Basil</span>
+</div>
+<span class="font-body-lg text-body-lg text-primary">€18</span>
+</li>
+<li class="flex justify-between items-end border-b border-outline-variant/30 pb-4 group">
+<div class="flex flex-col">
+<span class="font-headline-md text-2xl mb-1 group-hover:text-tomato-red transition-colors">Marinara</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Tomato, Garlic, Oregano, Extra Virgin Olive Oil</span>
+</div>
+<span class="font-body-lg text-body-lg text-primary">€14</span>
+</li>
+<li class="flex justify-between items-end border-b border-outline-variant/30 pb-4 group">
+<div class="flex flex-col">
+<span class="font-headline-md text-2xl mb-1 group-hover:text-tomato-red transition-colors">Diavola</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Spicy Salami, Chili, Fior di Latte, Basil</span>
+</div>
+<span class="font-body-lg text-body-lg text-primary">€20</span>
+</li>
+<li class="flex justify-between items-end border-b border-outline-variant/30 pb-4 group">
+<div class="flex flex-col">
+<span class="font-headline-md text-2xl mb-1 group-hover:text-tomato-red transition-colors">Salsiccia &amp; Friarielli</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Wild Broccoli, Italian Sausage, Provolone</span>
+</div>
+<span class="font-body-lg text-body-lg text-primary">€22</span>
+</li>
+</ul>
+<div class="mt-gutter flex flex-col md:flex-row items-center justify-between gap-gutter pt-8">
+<div class="text-left">
+<p class="font-label-caps text-label-caps text-outline uppercase tracking-widest">Available Daily</p>
+<p class="font-body-md text-body-md text-on-surface">12:00 — 22:00</p>
+</div>
+<button class="magnetic-pull px-12 py-6 bg-primary text-on-primary font-button-text text-lg rounded-DEFAULT uppercase tracking-[0.2em] hover:bg-tomato-red transition-all duration-500 shadow-xl" id="cta-button">
+                        Reserve a Table
+                    </button>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="mt-section-gap flex flex-col items-center">
+<p class="font-label-caps text-label-caps text-outline mb-4">END OF JOURNEY</p>
+<div class="scroll-line-container">
+<div class="scroll-line-fill" id="scroll-fill"></div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full px-6 md:px-margin-edge py-gutter flex flex-col md:flex-row justify-between items-center gap-unit border-t border-outline-variant bg-surface">
+<div class="font-headline-md text-headline-md text-primary">Neapolitan Space</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">
+            © 2024 Neapolitan Space. Crafted for the artisanal palate.
+        </div>
+<div class="flex gap-gutter">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tomato-red transition-colors" href="#">Instagram</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tomato-red transition-colors" href="#">Privacy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tomato-red transition-colors" href="#">Press</a>
+</div>
+</footer>
+<script>
+        // Magnetic Button Effect
+        const buttons = document.querySelectorAll('.magnetic-pull');
+        buttons.forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                
+                btn.style.transform = `translate(${x * 0.3}px, ${y * 0.3}px)`;
+            });
+            
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = 'translate(0px, 0px)';
+            });
+        });
+
+        // Scroll Line Progress
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement, 
+                  b = document.body,
+                  st = 'scrollTop',
+                  sh = 'scrollHeight';
+            const percent = (h[st]||b[st]) / ((h[sh]||b[sh]) - h.clientHeight) * 100;
+            document.getElementById('scroll-fill').style.height = percent + '%';
+            
+            // Adjust Bokeh intensity based on scroll
+            const bokeh = document.querySelector('.bokeh-bg');
+            const blurValue = Math.min(20, 8 + (percent / 10));
+            bokeh.style.filter = `blur(${blurValue}px)`;
+        });
+
+        // Staggered character reveal simulation (simple version)
+        document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.stagger-fade-in');
+            elements.forEach((el, index) => {
+                setTimeout(() => {
+                    el.classList.add('opacity-100');
+                }, index * 200);
+            });
+        });
+    </script>
+</body></html>
