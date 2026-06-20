@@ -1,9 +1,7 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import './Hero.css'
-
-const PIZZA_IMG =
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuCudwMMb6mZ28A5irH5p5JUK0czAGt-iuUWWqoWWxE0TI28AA7ooEXRoH9w4DYcPRdP3tAVVtNlAMMm201Rlpujw8LE2IWUDV4d9q2p4rNFJWe0K8sGyzWon2dz3k0r7yvGJy5j2TJ6Xlw-nrtokOniLHzh2wz_8phwo3QEPRNwuLFISwgXR3CKdS_x3KX45U5azEAefpid5IauqiDY5SKmcxvTmEKXlEGt_cuzmZ_UUT6BnB1bRJT9e109PNVmzMJFWuxn0Zsk9VaT'
+import PIZZA_IMG from '../assets/hero-pizza.jpg'
 
 export default function Hero() {
   const navRef = useRef(null)
